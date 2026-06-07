@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Selectors Playground</title>
+    <style>
+        /* 1. Universal Selector (*): Resets margin and padding for all elements */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 2. Element Selector: Styles all <h2> tags */
+        h2 {
+            color: darkblue;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* 3. ID Selector (#): Styles the specific element with id="mainHeader" */
+        #mainHeader {
+            background-color: navy;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* 4. Class Selector (.): Styles any element with class="eventCard" */
+        .eventCard {
+            background-color: lightgray;
+            border: 2px solid gray;
+            width: 300px;
+            margin: 20px auto; /* Centers the card */
+            padding: 15px;
+        }
+
+        /* 5. Grouping Selector (,): Styles both <h3> and <p> tags the same way */
+        h3, p {
+            font-family: Arial, sans-serif;
+            color: #333333;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="mainHeader">Community Portal</h1>
+    
+    <h2>Upcoming Events</h2>
+
+    <div class="eventCard">
+        <h3>Tech Meetup</h3>
+        <p>Join us for a hands-on workshop covering the basics of web development.</p>
+    </div>
+
+    <div class="eventCard">
+        <h3>Art Expo</h3>
+        <p>Local artists showcasing their latest work in the town hall.</p>
+    </div>
+
+</body>
+</html>

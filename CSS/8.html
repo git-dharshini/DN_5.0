@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Box Model & Layout Control</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        /* Demonstrating Padding, Margin, and Border */
+        .eventCard {
+            background-color: white;
+            
+            /* PADDING: Space INSIDE the border, pushing text away from the edge */
+            padding: 25px; 
+            
+            /* BORDER: The line around the element */
+            border: 3px solid #007BFF; 
+            
+            /* MARGIN: Space OUTSIDE the border, pushing other elements away */
+            margin: 30px; 
+        }
+
+        /* Demonstrating Outline on form fields */
+        input[type="text"] {
+            padding: 10px;
+            margin-top: 10px;
+            border: 1px solid gray;
+        }
+
+        /* Outline appears when the user clicks inside the input field */
+        input[type="text"]:focus {
+            /* Outline is like a border, but it doesn't take up physical space in the layout */
+            outline: 3px solid #28a745; 
+            border-color: transparent;
+        }
+
+        /* Comparing visibility vs display */
+        .hidden-visibility {
+            /* Element is invisible, but still takes up empty space on the page */
+            visibility: hidden; 
+        }
+
+        .none-display {
+            /* Element is completely removed from the page layout */
+            display: none; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="eventCard">
+        <h2>Understanding the Box Model</h2>
+        <p>This box has 25px of padding inside, a 3px blue border, and 30px of margin outside separating it from the edges of the screen.</p>
+        
+        <label for="name">Register your name:</label><br>
+        <input type="text" id="name" placeholder="Click me to see the outline!">
+    </div>
+
+    <div class="eventCard">
+        <h2>Visibility vs Display</h2>
+        <p>Below this paragraph is a box with <b>visibility: hidden</b>. Notice the blank space.</p>
+        <div class="hidden-visibility" style="background-color: red; color: white; padding: 10px;">You can't see me, but I take up space!</div>
+        
+        <p>Below this paragraph is a box with <b>display: none</b>. Notice there is NO blank space.</p>
+        <div class="none-display" style="background-color: red; color: white; padding: 10px;">I am completely gone from the layout!</div>
+    </div>
+
+</body>
+</html>
